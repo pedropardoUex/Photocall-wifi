@@ -1,0 +1,14 @@
+# Fotos de los invitados: nunca al repositorio
+fotos/
+copia/
+# Certificado autofirmado y su clave privada
+certificado_*.crt
+certificado_*.key
+# Configuracion local
+config.json
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.tmp
